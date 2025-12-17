@@ -10,3 +10,4 @@ namespace MKK.Models
         public string LoanId { get; set; } // Идентификатор займа
     }
 }
+ 
